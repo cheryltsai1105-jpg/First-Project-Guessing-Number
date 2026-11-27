@@ -23,7 +23,7 @@ int main() {
     FN = (N + NT)*6 + 7 - 10;
     max = (rand() % 9) + 1; //1-10
     min = 10 - max;
-    cout << "Guess the number in 3 tries. It is between:" << FN - min << "and" << FN + max << endl;
+    cout << "Guess the number in 3 tries. It is between: " << FN - min << " and " << FN + max << endl;
     cout << "First Guess:";
     cin >> G;
     if(G == FN) {
